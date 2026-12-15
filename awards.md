@@ -4,8 +4,6 @@ permalink: /awards/index.html
 title: Awards
 ---
 
-> Update: 1st Mar. 2025
-
 ### 科研获奖
 
 - **2026年中国电工技术学会科技进步一等奖**：新能源大基地送出系统次/超同步振荡防控关键技术及应用<br>
